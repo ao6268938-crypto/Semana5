@@ -1,0 +1,4 @@
+Esta ruta lo que hace es recibir un mensaje y contestar nuevamente el mensaje en un archivo
+json
+
+El post nos sirve para recibir solicitudes de la comunidad

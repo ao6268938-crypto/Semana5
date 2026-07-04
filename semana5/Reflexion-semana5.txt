@@ -1,0 +1,8 @@
+Las APIs permiten que diferentes aplicaciones se comuniquen entre sí y compartan información 
+de forma rápida y organizada. En una comunidad, una API puede recibir, almacenar y distribuir
+ datos sin que las personas tengan que hacerlo manualmente.
+
+Por ejemplo, una comunidad podría tener una API para recibir reportes sobre daños en las vías
+, problemas de seguridad, cortes de agua o actividades comunitarias. Cada reporte se envía
+ mediante una petición POST, se almacena en una base de datos y luego puede ser consultado 
+ por otras personas o aplicaciones mediante una petición GET.
